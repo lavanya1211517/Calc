@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 20px;
+}
+h2 {
+    text-align: center;
+    font-size: 30px;
+}
+.cont {
+    border: 2px solid black;
+    width: 300px;
+    padding: 20px;
+    margin: 30px auto;
+    background: linear-gradient(45deg, grey, lightgrey);
+    border-radius: 40px;
+    box-sizing: border-box;
+}
+#tbox {
+    width: 100%;
+    height: 55px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    padding: 10px;
+    font-size: 22px;
+    text-align: right;
+    background-color: white;
+    border: 2px solid grey;
+    border-radius: 12px;
+}
+.calci {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+button {
+    background-color: aquamarine;
+    width: 100%;
+    height: 48px;
+    border: 2px solid grey;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: turquoise;
+}
+.equal {
+    grid-column: span 2;
+}

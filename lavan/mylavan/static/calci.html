@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <title>
+            CALCULATOR 
+        </title>
+        <link href="calci.css" rel="stylesheet">
+        <script src="calci.js"></script>
+    </head>
+    <body class="body">
+            <h2>
+                CALCULATOR
+            </h2>
+            <h2>
+                Lavanya V (26009527)
+            </h2>
+        <div class="cont">
+            <input type="text" disabled id="tbox"><br><br>
+            <div class="calci">
+                <div class="calc">
+                    <button onclick="append('9')">9</button>
+                    <button onclick="append('8')">8</button>
+                    <button onclick="append('7')">7</button>
+                    <button onclick="AC()">AC</button><br><br>
+                </div>
+                <div class="calc">
+                    <button onclick="append('6')">6</button>
+                    <button onclick="append('5')">5</button>
+                    <button onclick="append('4')">4</button>
+                    <button onclick="appendop('+')">+</button><br><br>
+                </div>
+                <div class="calc">
+                    <button onclick="append('3')">3</button>
+                    <button onclick="append('2')">2</button>
+                    <button onclick="append('1')">1</button>
+                    <button onclick="appendop('*')">*</button><br><br>
+                </div>
+                <div class="calc">
+                    <button onclick="append('.')">.</button>
+                    <button onclick="append('0')">0</button>
+                    <button onclick="appendop('/')">/</button>
+                    <button onclick="res()">=</button><br><br>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
